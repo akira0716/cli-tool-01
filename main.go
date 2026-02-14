@@ -1,9 +1,11 @@
+/*
+Copyright © 2026 NAME HERE <EMAIL ADDRESS>
+
+*/
 package main
 
-import (
-	"fmt"
-)
+import "cli-tool-01/cmd"
 
 func main() {
-	fmt.Print("Hello")
+	cmd.Execute()
 }
